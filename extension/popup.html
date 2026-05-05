@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShieldScope AI</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="popup-shell">
+      <div class="badge">ShieldScope AI</div>
+      <h1>Current Website Risk Check</h1>
+      <p class="subtle">Scan the active tab and receive an instant High Risk warning if needed.</p>
+
+      <div id="url" class="url-card">Loading current tab...</div>
+
+      <button id="scanButton" class="scan-button">Analyze Website</button>
+
+      <section id="result" class="result-card hidden">
+        <div class="result-header">
+          <span>Classification</span>
+          <span id="classification" class="pill">Pending</span>
+        </div>
+        <h2 id="score">Risk score: --</h2>
+        <p id="reason">Waiting for scan results...</p>
+      </section>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+  </html>
+

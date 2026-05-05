@@ -1,0 +1,17 @@
+node_modules/
+.next/
+dist/
+coverage/
+.env
+.env.local
+.venv/
+__pycache__/
+*.pyc
+storage/
+backend/storage/
+backend/.env
+frontend/.env.local
+ai-service/.env
+ai-service/artifacts/*.joblib
+ai-service/data/generated_training_data.csv
+

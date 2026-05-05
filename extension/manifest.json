@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "ShieldScope AI Detector",
+  "version": "1.0.0",
+  "description": "Detect high-risk websites from the current browser tab.",
+  "permissions": ["activeTab", "tabs"],
+  "host_permissions": ["http://localhost:8080/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "ShieldScope AI"
+  }
+}
+
